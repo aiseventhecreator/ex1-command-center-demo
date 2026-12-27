@@ -6,12 +6,13 @@
 
 ## Try it
 
-Open `index.html` locally, or use the repository's GitHub Pages deployment once available. Start M01 or M06, simulate an interruption, retry, and complete it. Follow the dependencies toward the final simulated release. Export the JSON checkpoint, reload, and restore if needed.
+[Launch the live demo](https://aiseventhecreator.github.io/ex1-command-center-demo/), or open `index.html` locally. Start M01 or M06, simulate an interruption, retry, and complete it. Follow the dependencies toward the final simulated release. Export the JSON checkpoint, reload, and restore if needed.
 
 ## Evidence
 
 - 29 automated Node tests: dependency constraints, approval gates, failure and interruption recovery, attempt count, completed-state protection, replay, malformed checkpoints, event sequencing and capacity.
 - Run: `node --test tests/engine.test.cjs`
+- Live Chrome check: interruption, retry, approval revocation, reload persistence, invalid and valid checkpoint restore, and 9/9 simulated mission completion. Mobile and cross-browser testing not performed.
 - No dependencies, API keys, external services or private production code.
 
 ## Design and limitations
